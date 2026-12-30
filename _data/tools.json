@@ -5187,6 +5187,14 @@
     "featured": false
   },
   {
+    "name": "Dates and Hours",
+    "url": "https://datesandhours.com/",
+    "description": "Count days from today, days between two dates and hours worked, with business days that skip US, UK, Canadian or Australian holidays.",
+    "category": "Calculator Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
